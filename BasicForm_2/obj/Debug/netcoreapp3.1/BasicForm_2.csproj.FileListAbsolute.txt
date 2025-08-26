@@ -1,0 +1,15 @@
+C:\Users\joenm\Desktop\Personal Side Projects of IT\Works of Visual Studio - C#, NET\BasicForm_2\BasicForm_2\bin\Debug\netcoreapp3.1\BasicForm_2.exe
+C:\Users\joenm\Desktop\Personal Side Projects of IT\Works of Visual Studio - C#, NET\BasicForm_2\BasicForm_2\bin\Debug\netcoreapp3.1\BasicForm_2.deps.json
+C:\Users\joenm\Desktop\Personal Side Projects of IT\Works of Visual Studio - C#, NET\BasicForm_2\BasicForm_2\bin\Debug\netcoreapp3.1\BasicForm_2.runtimeconfig.json
+C:\Users\joenm\Desktop\Personal Side Projects of IT\Works of Visual Studio - C#, NET\BasicForm_2\BasicForm_2\bin\Debug\netcoreapp3.1\BasicForm_2.runtimeconfig.dev.json
+C:\Users\joenm\Desktop\Personal Side Projects of IT\Works of Visual Studio - C#, NET\BasicForm_2\BasicForm_2\bin\Debug\netcoreapp3.1\BasicForm_2.dll
+C:\Users\joenm\Desktop\Personal Side Projects of IT\Works of Visual Studio - C#, NET\BasicForm_2\BasicForm_2\bin\Debug\netcoreapp3.1\BasicForm_2.pdb
+C:\Users\joenm\Desktop\Personal Side Projects of IT\Works of Visual Studio - C#, NET\BasicForm_2\BasicForm_2\obj\Debug\netcoreapp3.1\BasicForm_2.csprojAssemblyReference.cache
+C:\Users\joenm\Desktop\Personal Side Projects of IT\Works of Visual Studio - C#, NET\BasicForm_2\BasicForm_2\obj\Debug\netcoreapp3.1\BasicForm_2.Form1.resources
+C:\Users\joenm\Desktop\Personal Side Projects of IT\Works of Visual Studio - C#, NET\BasicForm_2\BasicForm_2\obj\Debug\netcoreapp3.1\BasicForm_2.csproj.GenerateResource.cache
+C:\Users\joenm\Desktop\Personal Side Projects of IT\Works of Visual Studio - C#, NET\BasicForm_2\BasicForm_2\obj\Debug\netcoreapp3.1\BasicForm_2.AssemblyInfoInputs.cache
+C:\Users\joenm\Desktop\Personal Side Projects of IT\Works of Visual Studio - C#, NET\BasicForm_2\BasicForm_2\obj\Debug\netcoreapp3.1\BasicForm_2.AssemblyInfo.cs
+C:\Users\joenm\Desktop\Personal Side Projects of IT\Works of Visual Studio - C#, NET\BasicForm_2\BasicForm_2\obj\Debug\netcoreapp3.1\BasicForm_2.csproj.CoreCompileInputs.cache
+C:\Users\joenm\Desktop\Personal Side Projects of IT\Works of Visual Studio - C#, NET\BasicForm_2\BasicForm_2\obj\Debug\netcoreapp3.1\BasicForm_2.dll
+C:\Users\joenm\Desktop\Personal Side Projects of IT\Works of Visual Studio - C#, NET\BasicForm_2\BasicForm_2\obj\Debug\netcoreapp3.1\BasicForm_2.pdb
+C:\Users\joenm\Desktop\Personal Side Projects of IT\Works of Visual Studio - C#, NET\BasicForm_2\BasicForm_2\obj\Debug\netcoreapp3.1\BasicForm_2.genruntimeconfig.cache
